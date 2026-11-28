@@ -4,18 +4,8 @@ Repositório acadêmico da disciplina de Web Design, do curso de Engenharia da C
 
 ## Organização
 
-| Seção | Conteúdo previsto |
+| Pasta | Conteúdo |
 |---|---|
-| [01-Anotacoes](./01-Anotacoes/) | Anotações de aula |
-| [02-Resumos](./02-Resumos/) | Resumos dos conteúdos |
-| [03-Materiais-de-apoio](./03-Materiais-de-apoio/) | Aulas, templates, planos e critérios |
-| [04-Referencias](./04-Referencias/) | Fontes de estudo |
-| [05-Atividades](./05-Atividades/) | Atividades 02 a 08 |
-| [06-Exercicios](./06-Exercicios/) | Exercícios |
-| [07-Codigos-fonte](./07-Codigos-fonte/) | HTML, CSS e JavaScript |
-| [08-Exemplos-praticos](./08-Exemplos-praticos/) | Exemplos de implementação |
-| [09-Projetos](./09-Projetos/) | Projetos acadêmicos |
-
-## Situação
-
-Estrutura inicial preparada para inclusão dos materiais acadêmicos.
+| [01-Materiais-da-disciplina](./01-Materiais-da-disciplina/) | 8 aulas, 3 modelos de documentos e apresentação, 2 critérios de avaliação e 2 documentos de planejamento da disciplina |
+| [02-Atividades](./02-Atividades/) | 7 atividades em PDF, da Atividade 02 à Atividade 08 |
+| [03-Projeto-HydroCasa](./03-Projeto-HydroCasa/Avaliacao-Final/) | Relatório da avaliação final de Web Design do projeto HydroCasa |
